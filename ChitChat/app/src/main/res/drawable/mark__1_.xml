@@ -1,0 +1,28 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="26dp"
+    android:viewportWidth="20"
+    android:viewportHeight="26">
+  <path
+      android:pathData="M17.195,22.236C16.834,21.023 17.257,19.724 17.73,18.549C18.531,16.697 18.967,14.707 19.017,12.689C19.017,9.048 17.759,5.291 15.058,2.771C13.683,1.521 11.914,0.794 10.059,0.719C8.205,0.644 6.383,1.224 4.912,2.359C1.701,4.833 0.669,9.002 0.714,12.887V14.751M13.985,6.351C12.373,4.289 10.157,3.464 7.884,4.47C6.1,5.262 4.907,7.002 4.299,8.804C3.53,11.073 3.888,13.452 3.637,15.794C3.501,17.118 3.029,18.487 1.993,19.303M15.14,8.45C15.648,9.797 15.905,11.227 15.896,12.668C15.888,14.489 15.466,16.285 14.663,17.918C14.207,18.854 13.245,20.503 11.97,19.856C10.93,19.328 11.103,18.108 11.399,17.176C11.962,15.406 12.784,13.877 12.866,11.972C12.945,10.186 12.385,8.31 10.618,7.559C10.115,7.342 9.554,7.3 9.024,7.438C8.494,7.576 8.025,7.887 7.691,8.322C6.19,10.384 7.037,12.668 6.342,14.941M9.125,15.304C8.443,17.217 7.662,19.497 8.303,21.526C9.088,24 11.913,24.85 14.182,24.05M5.939,17.699C5.726,18.485 5.421,19.242 5.031,19.955C4.639,20.671 4.073,21.277 3.386,21.716M9.763,12.635C9.921,11.937 9.966,11.217 9.894,10.503C9.984,11.216 9.939,11.939 9.763,12.635Z"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.42515"
+      android:fillColor="#00000000"
+      android:strokeColor="#E95322"
+      android:strokeLineCap="round"/>
+</vector>

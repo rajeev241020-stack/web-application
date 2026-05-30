@@ -1,0 +1,28 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+  <path
+      android:pathData="M5.62,9.801L9.797,5.624M10.542,13.415C10.845,12.629 11.154,11.847 11.468,11.067L13.573,5.803C13.969,4.814 14.366,3.823 14.765,2.828C14.927,2.422 14.965,1.977 14.872,1.549C14.819,1.305 14.697,1.081 14.52,0.904C14.343,0.727 14.119,0.605 13.875,0.552C13.447,0.459 13.002,0.496 12.596,0.659L4.357,3.956C3.576,4.27 2.793,4.579 2.009,4.882C1.448,5.1 0.794,5.394 0.584,6.003C0.085,7.468 1.973,8.167 3.001,8.543C3.986,8.901 5.283,9.213 5.894,10.139C6.352,10.829 6.602,11.653 6.884,12.426C7.26,13.449 7.958,15.342 9.424,14.843C10.038,14.63 10.324,13.976 10.542,13.415Z"
+      android:strokeLineJoin="round"
+      android:strokeWidth="1.00311"
+      android:fillColor="#00000000"
+      android:strokeColor="#E95322"
+      android:strokeLineCap="round"/>
+</vector>
