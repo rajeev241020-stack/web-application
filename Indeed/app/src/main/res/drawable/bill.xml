@@ -1,0 +1,28 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="15dp"
+    android:height="21dp"
+    android:viewportWidth="15"
+    android:viewportHeight="21">
+  <path
+      android:strokeWidth="1"
+      android:pathData="M8.279,19.56C8.248,19.819 8.123,20.058 7.928,20.231C7.732,20.404 7.48,20.5 7.219,20.5C6.958,20.5 6.705,20.404 6.51,20.231C6.315,20.058 6.19,19.819 6.159,19.56M0.745,13.192C1.211,12.016 1.384,10.745 1.252,9.488C1.195,8.972 1.207,8.45 1.288,7.937C1.535,6.471 2.294,5.139 3.431,4.179C4.568,3.218 6.01,2.691 7.499,2.691C8.989,2.691 10.43,3.218 11.567,4.179C12.705,5.139 13.464,6.471 13.71,7.937C13.791,8.45 13.804,8.972 13.747,9.488C13.617,10.745 13.791,12.015 14.253,13.192C14.442,13.636 14.524,14.119 14.494,14.601C14.463,15.083 14.321,15.551 14.077,15.968C13.834,16.385 13.497,16.74 13.092,17.004C12.687,17.269 12.226,17.436 11.746,17.491C8.925,17.807 6.077,17.807 3.255,17.491C2.775,17.435 2.314,17.269 1.91,17.004C1.505,16.74 1.167,16.385 0.924,15.968C0.68,15.551 0.537,15.083 0.506,14.601C0.475,14.119 0.557,13.637 0.745,13.192ZM8.621,1.617C8.621,2.234 8.12,2.734 7.502,2.734C6.884,2.734 6.384,2.234 6.384,1.617C6.384,1 6.884,0.5 7.502,0.5C8.12,0.5 8.621,1 8.621,1.617Z"
+      android:strokeLineJoin="round"
+      android:fillColor="#00000000"
+      android:strokeColor="#E95322"
+      android:strokeLineCap="round"/>
+</vector>

@@ -32,7 +32,7 @@ class Splash_Screen : AppCompatActivity() {
         Handler(Looper.getMainLooper()).postDelayed({
          startActivity(Intent(this@Splash_Screen, Log_In_Screen::class.java))
             finish()
-        },10000)
+        },1000)
     }
 
 }

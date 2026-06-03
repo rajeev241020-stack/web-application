@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Web Browser Application</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_web_view_screen">WebView_Screen</string>
+    <string name="title_activity_history_screen">HistoryScreen</string>
+    <string name="web_clint">1038323276715-ie51u2o2ov656qioh96qhrku804clpef.apps.googleusercontent.com</string>
+</resources>

@@ -23,15 +23,15 @@ class Profile : Fragment() {
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
-        binding.imageChange.setOnClickListener {
-
-            if (binding.imageChange.tag == "image1") {
-                binding.imageChange.setBackgroundResource(R.drawable.drick)
-                binding.imageChange.tag = "image2"
-            } else {
-                binding.imageChange.setBackgroundResource(R.drawable.cup_cake)
-                binding.imageChange.tag = "image1"
-            }
-        }
+//        binding.imageChange.setOnClickListener {
+//
+//            if (binding.imageChange.tag == "image1") {
+//                binding.imageChange.setBackgroundResource(R.drawable.drick)
+//                binding.imageChange.tag = "image2"
+//            } else {
+//                binding.imageChange.setBackgroundResource(R.drawable.cup_cake)
+//                binding.imageChange.tag = "image1"
+//            }
+//        }
     }
 }
